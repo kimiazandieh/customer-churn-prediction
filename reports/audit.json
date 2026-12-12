@@ -1,0 +1,13 @@
+{
+  "rows": 4225,
+  "duplicates": 0,
+  "duplicate_profiles": 15,
+  "iqr_flags": {
+    "tenure": 0,
+    "MonthlyCharges": 0,
+    "TotalCharges": 0
+  },
+  "churn": 1121,
+  "prevalence": 0.26532544378698225,
+  "median_abs_billing_gap": 28.5
+}

@@ -1,0 +1,13 @@
+.venv/
+.env*
+__pycache__/
+*.pyc
+.*_cache/
+.ipynb_checkpoints/
+data/*/*
+models/*
+!.gitkeep
+predictions.csv
+.DS_Store
+catboost_info/
+.streamlit/secrets.toml
